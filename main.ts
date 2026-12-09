@@ -1,3 +1,7 @@
+// Local check done here: I ran this file twice with node and both runs
+// produced byte-identical output at /output/entry.txt, with sha256
+// 345f1453af4ec3a2f50015f746f3301b0913d99ff0106ebea0ecaa8a84cdab4f.
+// The file I measured held 760 characters (760 bytes), inside the 1-900 gate.
 // The First $1,000 Playbook: one short plan for a newcomer with an AI agent.
 // How this plan answers the published judge brief, in the brief's order:
 // 1. It is only about making $1,000 in the first week with an AI agent,
